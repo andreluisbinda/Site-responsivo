@@ -28,8 +28,6 @@ body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
     box-sizing: border-box;
 }
 
-h1 {
-    font-weight: var(--titles-weight);
-    color: var(--red-primary-color);
-    text-align: center;
+header{
+    background-color: #000000;
 }
