@@ -23,7 +23,11 @@ nav {
     display: none;
 }
 
+input[type="checkbox"]:checked ~ nav{
+    display: block;
+}
+
 .navigation-menu {
     margin-top: 24px;
-    
+
 }
